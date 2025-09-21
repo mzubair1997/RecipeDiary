@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.zubair.recipesdiary">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        tools:ignore="GoogleAppIndexingWarning">
+        <activity
+            android:name=".Splash"
+            android:theme="@style/AppTheme1">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Home"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name=".MyProfile"
+            android:parentActivityName=".Chef_Account" />
+        <activity
+            android:name=".MyRecipes"
+            android:parentActivityName=".MyProfile" />
+        <activity android:name=".User_Login" />
+        <activity android:name=".User_Registration" />
+        <activity
+            android:name=".View_Categories"
+            android:parentActivityName=".Home" />
+        <activity android:name=".Chef_Account" />
+        <activity
+            android:name=".Chef_Recipes"
+            android:parentActivityName=".Home" />
+        <activity
+            android:name=".Upload_Recipes_video"
+            android:parentActivityName=".Chef_CRUD_Recipes_Videos" />
+        <activity
+            android:name=".My_Favorite_Recipes"
+            android:parentActivityName=".Chef_Account" />
+        <activity
+            android:name=".Chef_Account_Setting"
+            android:parentActivityName=".Chef_Account" />
+        <activity
+            android:name=".Bookmarked_recipes_view"
+            android:parentActivityName=".Recipes_Categories_Modul.Recipes_Categoires" />
+        <activity
+            android:name=".Recipes_view"
+            android:parentActivityName=".Chef_Recipes" />
+        <activity
+            android:name=".Chef_CURD_Recipes"
+            android:parentActivityName=".Chef_Account_Setting" />
+        <activity
+            android:name=".Chef_CURD_Recipes_view"
+            android:parentActivityName=".Chef_Account_Setting" />
+        <activity
+            android:name=".About"
+            android:parentActivityName=".Home" />
+        <activity android:name=".Chef_Registration" />
+        <activity
+            android:name=".SingleCategoiresRecipes"
+            android:parentActivityName=".View_Categories" />
+        <activity android:name=".Welcome_Page" />
+        <activity
+            android:name=".Recipes_Categories_Modul.Pakistani_Recipes"
+            android:parentActivityName=".Recipes_Categories_Modul.Recipes_Categoires" />
+        <activity
+            android:name=".Recipes_Categories_Modul.Chinese_Recipes"
+            android:parentActivityName=".Recipes_Categories_Modul.Recipes_Categoires" />
+        <activity
+            android:name=".Recipes_Categories_Modul.Germani_Recipes"
+            android:parentActivityName=".Recipes_Categories_Modul.Recipes_Categoires" />
+        <activity
+            android:name=".Recipes_Categories_Modul.FastFood_Recipes"
+            android:parentActivityName=".Recipes_Categories_Modul.Recipes_Categoires" />
+        <activity
+            android:name=".Recipes_Categories_Modul.Recipes_Categoires"
+            android:parentActivityName=".Home" />
+        <activity
+            android:name=".YouTube_Video_FullScreen"
+            android:screenOrientation="landscape"
+            android:theme="@style/AppTheme2" />
+        <activity
+            android:name=".Chef_CRUD_Recipes_Videos"
+            android:parentActivityName=".Chef_Account" />
+        <activity
+            android:name=".Chef_CRUD_Recipe_Video_URL_Views"
+            android:parentActivityName=".Chef_CRUD_Recipes_Videos" />
+        <activity android:name=".Chef_Login" />
+        <activity android:name=".User_Profile" />
+        <activity android:name=".Bookmarked_Recipes.User_Bookmarked_Recipes"
+            android:parentActivityName=".Home"
+            />
+        <activity android:name=".Bookmarked_Recipes.User_Bookmarked_Views"
+            android:parentActivityName=".Bookmarked_Recipes.User_Bookmarked_Recipes"
+            />
+        <activity android:name=".User_Forget_Password" />
+        <activity android:name=".Chef_Forget_Password"></activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    >
+    <TextView
+        android:id="@+id/about"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="@string/About"
+        android:textSize="25dp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_weight="1"
+        android:textColor="@color/colorPrimary"
+        android:background="@color/colorPrimaryDark"
+        />
+    <TextView
+        android:id="@+id/recpies"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="@string/Recipes"
+        android:textSize="25dp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_weight="1"
+        android:textColor="@color/colorPrimary"
+        android:background="@color/colorPrimaryDark"
+        />
+    <TextView
+        android:id="@+id/video"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="@string/Videos"
+        android:textSize="25dp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_weight="1"
+        android:textColor="@color/colorPrimary"
+        android:background="@color/colorPrimaryDark"
+        />
+
+</LinearLayout>

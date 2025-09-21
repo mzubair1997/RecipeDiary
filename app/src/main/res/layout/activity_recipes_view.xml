@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Recipes_view">
+    <TextView
+        android:id="@+id/userregis_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"/>
+    <TextView
+        android:id="@+id/recipe_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"/>
+
+    <android.support.design.widget.AppBarLayout
+        android:id="@+id/recipebarlayout_id"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+
+        <android.support.design.widget.CollapsingToolbarLayout
+            android:id="@+id/recipecollaptoolbar_id"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:contentScrim="?attr/colorPrimary"
+            app:expandedTitleMarginEnd="64dp"
+            app:expandedTitleMarginStart="48dp"
+            app:layout_scrollFlags="exitUntilCollapsed|scroll"
+            app:title="Recipe Name">
+
+            <LinearLayout
+                android:id="@+id/image_name_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentStart="true"
+                android:layout_alignTop="@+id/recipebarlayout_crud_id"
+                android:layout_marginLeft="5dp"
+                android:layout_marginStart="5dp"
+                android:padding="30dp"
+                android:layout_gravity="top"
+                android:orientation="horizontal"
+                >
+
+                <com.mikhaellopez.circularimageview.CircularImageView
+                    android:id="@+id/recipeimageView_ls"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:padding="4dp"
+                    android:src="@drawable/chicken_birayani" />
+
+                <TextView
+                    android:id="@+id/recipe_textview_ls"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginTop="40dp"
+                    android:layout_toRightOf="@id/recipeimageView_ls"
+                    android:background="@color/colorPrimaryDark"
+                    android:gravity="center"
+                    android:text="Chicken biryani"
+                    android:textSize="25dp"
+
+                    />
+            </LinearLayout>
+           <LinearLayout
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:orientation="vertical"
+               android:layout_alignLeft="@+id/image_name_layout"
+               android:layout_alignStart="@+id/image_name_layout"
+               android:layout_below="@+id/image_name_layout"
+               android:weightSum="2"
+               >
+               <ImageView
+                   android:id="@+id/bookmarked"
+                   android:layout_width="50dp"
+                   android:layout_height="50dp"
+                   android:layout_marginTop="150dp"
+                   android:layout_marginLeft="300dp"
+                   android:src="@drawable/likeon"
+                   />
+
+           </LinearLayout>
+
+
+        </android.support.design.widget.CollapsingToolbarLayout>
+
+
+    </android.support.design.widget.AppBarLayout>
+
+    <android.support.v4.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentStart="true"
+                >
+
+                <TextView
+                    android:id="@+id/pttitle"
+                    android:layout_width="100dp"
+                    android:layout_height="50dp"
+                    android:background="@color/colorAccent"
+                    android:gravity="center"
+                    android:text="@string/Preparation_Time"
+                    android:textColor="@color/colorWhites"
+                    android:textSize="17dp" />
+
+                <View
+                    android:layout_width="100dp"
+                    android:layout_height="2dp"
+                    android:background="@color/colorPrimary"></View>
+
+                <TextView
+                    android:id="@+id/recipes_ppt_ls"
+                    android:layout_width="100dp"
+                    android:layout_height="50dp"
+                    android:background="@color/colorAccent"
+                    android:gravity="center"
+                    android:hint="@string/Preparation_Time"
+                    android:textColor="@color/colorWhites"
+                    android:textColorHint="@color/colorWhites"
+                    android:textSize="17dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="110dp"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentStart="true"
+                >
+
+                <TextView
+                    android:id="@+id/cooking_title"
+                    android:layout_width="140dp"
+                    android:layout_height="50dp"
+
+                    android:background="@color/colorAccent"
+                    android:gravity="center"
+                    android:hint="@string/Cooking_Hours"
+                    android:textColor="@color/colorWhites"
+                    android:textColorHint="@color/colorWhites"
+                    android:textSize="20dp" />
+
+                <View
+                    android:layout_width="140dp"
+                    android:layout_height="2dp"
+                    android:background="@color/colorPrimary"></View>
+
+                <TextView
+                    android:id="@+id/recipes_coho_textview"
+                    android:layout_width="140dp"
+                    android:layout_height="50dp"
+                    android:background="@color/colorAccent"
+                    android:gravity="center"
+                    android:hint="@string/Cooking_Hours"
+                    android:textColor="@color/colorWhites"
+                    android:textColorHint="@color/colorWhites"
+                    android:textSize="20dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="255dp"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                android:layout_alignParentLeft="true"
+                android:layout_alignParentStart="true"
+                >
+
+                <TextView
+                    android:id="@+id/serves_title"
+                    android:layout_width="100dp"
+                    android:layout_height="50dp"
+                    android:background="@color/colorAccent"
+                    android:gravity="center"
+                    android:hint="@string/Serves"
+                    android:textColor="@color/colorWhites"
+                    android:textColorHint="@color/colorWhites"
+                    android:textSize="20dp" />
+
+                <View
+                    android:layout_width="100dp"
+                    android:layout_height="2dp"
+                    android:background="@color/colorPrimary" />
+
+                <TextView
+                    android:id="@+id/recipes_serves_textview"
+                    android:layout_width="100dp"
+                    android:layout_height="50dp"
+                    android:background="@color/colorAccent"
+                    android:gravity="center"
+                    android:hint="@string/Serves"
+                    android:textColor="@color/colorWhites"
+                    android:textColorHint="@color/colorWhites"
+                    android:textSize="20dp" />
+            </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginTop="120dp"
+                    android:layout_marginRight="1dp"
+                    android:orientation="vertical"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:id="@+id/ingr_layout"
+                    >
+
+
+                    <TextView
+                        android:id="@+id/ingredient_title"
+                        android:layout_width="360dp"
+                        android:layout_height="50dp"
+                        android:background="@color/colorAccent"
+                        android:gravity="center"
+                        android:hint="@string/Ingredients_Required"
+                        android:textColor="@color/colorWhites"
+                        android:textColorHint="@color/colorWhites"
+                        android:textSize="20dp" />
+
+                    <View
+                        android:layout_width="360dp"
+                        android:layout_height="2dp"
+                        android:background="@color/colorPrimary" />
+
+
+                    <TextView
+                        android:id="@+id/recipe_ingr_textview"
+                        android:layout_width="360dp"
+                        android:layout_height="wrap_content"
+                        android:background="@color/colorAccent"
+                        android:gravity="top"
+                        android:hint="@string/Ingredients_Required"
+                        android:scrollbars="vertical"
+                        android:textColor="@color/colorWhites"
+                        android:textColorHint="@color/colorWhites"
+                        android:textSize="20dp" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="1dp"
+                    android:layout_marginTop="10dp"
+                    android:orientation="vertical"
+                    android:layout_alignLeft="@+id/ingr_layout"
+                    android:layout_alignStart="@+id/ingr_layout"
+                    android:layout_below="@+id/ingr_layout"
+                    >
+
+                    <TextView
+                        android:id="@+id/method_title"
+                        android:layout_width="360dp"
+                        android:layout_height="50dp"
+                        android:background="@color/colorAccent"
+                        android:gravity="center"
+                        android:hint="@string/Method"
+                        android:textColor="@color/colorWhites"
+                        android:textColorHint="@color/colorWhites"
+                        android:textSize="20dp" />
+
+                    <View
+                        android:layout_width="360dp"
+                        android:layout_height="2dp"
+                        android:background="@color/colorPrimary" />
+
+                    <TextView
+                        android:id="@+id/recipe_method_text"
+                        android:layout_width="360dp"
+                        android:layout_height="wrap_content"
+                        android:background="@color/colorAccent"
+                        android:gravity="top"
+                        android:hint="@string/Method"
+                        android:scrollbars="vertical"
+                        android:textColor="@color/colorWhites"
+                        android:textColorHint="@color/colorWhites"
+                        android:textSize="20dp" />
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+
+
+
+    </android.support.v4.widget.NestedScrollView>
+
+</android.support.design.widget.CoordinatorLayout>

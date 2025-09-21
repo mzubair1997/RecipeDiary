@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".User_Registration"
+    android:background="@color/colorPrimary"
+    >
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="60dp"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="20dp"
+        android:background="@color/colorAccent"
+        android:src="@drawable/ic_user" />
+
+    <EditText
+        android:id="@+id/userregistext"
+        android:layout_width="230dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="20dp"
+        android:background="@color/colorAccent"
+        android:gravity="center|left"
+        android:hint="@string/User_Name"
+        android:textColor="@color/colorWhites"
+        android:textColorHint="@color/colorWhites"
+        android:textSize="20dp" />
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="60dp"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="80dp"
+        android:background="@color/colorAccent"
+        android:src="@drawable/ic_mail"/>
+
+    <EditText
+        android:id="@+id/useremailstext"
+        android:layout_width="230dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginBottom="381dp"
+        android:background="@color/colorAccent"
+        android:gravity="center|left"
+        android:hint="@string/User_Email"
+        android:textColor="@color/colorWhites"
+        android:textColorHint="@color/colorWhites"
+        android:textSize="20dp" />
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="60dp"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="140dp"
+        android:background="@color/colorAccent"
+        android:src="@drawable/ic_pass"/>
+
+    <EditText
+        android:id="@+id/userpasswordtext"
+        android:layout_width="230dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="140dp"
+        android:background="@color/colorAccent"
+        android:gravity="center|left"
+        android:hint="@string/Password"
+        android:textColor="@color/colorWhites"
+        android:textColorHint="@color/colorWhites"
+        android:textSize="20dp"
+        />
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="60dp"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="200dp"
+        android:background="@color/colorAccent"
+        android:src="@drawable/ic_phon"/>
+
+    <EditText
+        android:id="@+id/userphonenumberstext"
+        android:layout_width="230dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="200dp"
+        android:layout_marginBottom="261dp"
+        android:background="@color/colorAccent"
+        android:gravity="center|left"
+        android:hint="@string/Phone_Number"
+        android:textColor="@color/colorWhites"
+        android:textColorHint="@color/colorWhites"
+        android:textSize="20dp" />
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="260dp"
+        android:background="@color/colorAccent"
+        android:src="@drawable/ic_gender"/>
+
+    <EditText
+        android:id="@+id/usergenderstext"
+        android:layout_width="230dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="260dp"
+        android:background="@color/colorAccent"
+        android:gravity="center|left"
+        android:hint="@string/Gander"
+        android:textColor="@color/colorWhites"
+        android:textColorHint="@color/colorWhites"
+        android:textSize="20dp" />
+
+
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="60dp"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="320dp"
+        android:background="@color/colorAccent"
+        android:src="@drawable/ic_city"/>
+
+    <EditText
+        android:id="@+id/usercitystext"
+        android:layout_width="230dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="110dp"
+        android:layout_marginTop="320dp"
+        android:background="@color/colorAccent"
+        android:gravity="center|left"
+        android:hint="@string/City"
+        android:textColor="@color/colorWhites"
+        android:textColorHint="@color/colorWhites"
+        android:textSize="20dp" />
+    <Button
+        android:id="@+id/userbtnregister"
+        android:layout_width="280dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="380dp"
+        android:layout_marginLeft="60dp"
+        android:text="@string/REGISTER"
+        android:textSize="17dp"
+        android:textColor="@color/colorWhites"
+        android:background="@color/colorPrimaryDark"
+        />
+
+</RelativeLayout>

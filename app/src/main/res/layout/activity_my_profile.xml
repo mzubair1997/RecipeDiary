@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MyProfile"
+    android:background="@color/colorPrimary"
+    >
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/registrationname"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            />
+
+      <RelativeLayout
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_gravity="center">
+
+          <com.mikhaellopez.circularimageview.CircularImageView
+              android:id="@+id/chefimg"
+              android:layout_width="100dp"
+              android:layout_height="100dp"
+              android:layout_gravity="top|center"
+              android:src="@drawable/chef_profile_image"
+              />
+          <Button
+              android:id="@+id/btncamra"
+              android:layout_width="40dp"
+              android:layout_height="40dp"
+              android:layout_marginLeft="70dp"
+              android:layout_marginTop="70dp"
+              android:layout_gravity="bottom|center"
+              android:background="@drawable/ic_camra"
+
+
+              />
+
+
+      </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="60dp"
+                android:background="@color/colorAccent"
+                android:src="@drawable/ic_chef"
+
+                />
+            <EditText
+                android:id="@+id/pfchefnametext"
+                android:layout_width="230dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="110dp"
+                android:hint="@string/Chef_Name"
+                android:textSize="17dp"
+                android:textColor="@color/colorWhites"
+                android:background="@color/colorAccent"
+                android:textColorHint="@color/colorWhites"
+                android:gravity="center|left"
+                />
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="60dp"
+                android:background="@color/colorAccent"
+                android:src="@drawable/ic_mail"
+                />
+            <EditText
+                android:id="@+id/chefemailtext"
+                android:layout_width="230dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="110dp"
+                android:hint="@string/Chef_Email"
+                android:textSize="17dp"
+                android:textColor="@color/colorWhites"
+                android:background="@color/colorAccent"
+                android:textColorHint="@color/colorWhites"
+                android:gravity="center|left"
+                />
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="60dp"
+                android:background="@color/colorAccent"
+                android:src="@drawable/ic_dob"
+                />
+            <EditText
+                android:id="@+id/pfdobtext"
+                android:layout_width="230dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="110dp"
+                android:hint="@string/Chef_Date_of_Birth"
+                android:textSize="17dp"
+                android:textColor="@color/colorWhites"
+                android:background="@color/colorAccent"
+                android:textColorHint="@color/colorWhites"
+                android:gravity="center|left"
+                />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="60dp"
+                android:background="@color/colorAccent"
+                android:src="@drawable/ic_skill"
+                />
+            <MultiAutoCompleteTextView
+                android:id="@+id/skilltext"
+                android:layout_width="230dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="110dp"
+                android:hint="@string/Skill"
+                android:textSize="17dp"
+                android:textColor="@color/colorWhites"
+                android:background="@color/colorAccent"
+                android:textColorHint="@color/colorWhites"
+                android:gravity="top"
+                />
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="60dp"
+                android:background="@color/colorAccent"
+                android:src="@drawable/ic_chef_experince"
+                />
+            <MultiAutoCompleteTextView
+                android:id="@+id/experiencetext"
+                android:layout_width="230dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="110dp"
+                android:hint="@string/Experience"
+                android:textSize="17dp"
+                android:textColor="@color/colorWhites"
+                android:background="@color/colorAccent"
+                android:textColorHint="@color/colorWhites"
+                android:gravity="top|left"
+                />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="60dp"
+                android:background="@color/colorAccent"
+                android:src="@drawable/ic_eduction"
+                />
+            <MultiAutoCompleteTextView
+                android:id="@+id/eductiontext"
+                android:layout_width="230dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="110dp"
+                android:hint="@string/Eduction"
+                android:textSize="17dp"
+                android:textColor="@color/colorWhites"
+                android:background="@color/colorAccent"
+                android:textColorHint="@color/colorWhites"
+                android:gravity="top|left"
+                />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <Button
+                android:id="@+id/pfsavebtn"
+                android:layout_width="280dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="60dp"
+                android:background="@color/colorPrimaryDark"
+                android:text="@string/Save"
+                android:textColor="@color/colorWhites"
+                android:textSize="20dp"
+                android:gravity="center"
+                />
+           
+        </RelativeLayout>
+    </LinearLayout>
+    
+
+
+</ScrollView>

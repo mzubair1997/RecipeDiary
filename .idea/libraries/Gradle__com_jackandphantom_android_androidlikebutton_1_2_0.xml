@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: com.jackandphantom.android:androidlikebutton-1.2.0">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/androidlikebutton-1.2.0.aar/44ff75cebeee9a6388bda07810dc8199/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/androidlikebutton-1.2.0.aar/44ff75cebeee9a6388bda07810dc8199/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.jackandphantom.android/androidlikebutton/1.2.0/1e9c41bde35f57a294b994294abd1b021035c678/androidlikebutton-1.2.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

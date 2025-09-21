@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:anroid="http://schemas.android.com/tools">
+    <item android:id="@+id/createprofile"
+        android:title="@string/Create_Profile"
+        android:icon="@drawable/ic_create_profile"
+        />
+    <item android:id="@+id/bookmarked"
+        android:title="@string/Booked_Marked_Recipes"
+        android:icon="@drawable/ic_bookmarke"
+
+        />
+    <item android:id="@+id/sharerecipes"
+        android:title="@string/Share_Recipes"
+        android:icon="@drawable/ic_share"
+
+        />
+    <item android:id="@+id/languge"
+        android:title="@string/Language"
+        android:icon="@drawable/ic_languages"
+
+        />
+    <item android:id="@+id/viewcategories"
+        android:title="@string/View_Categories"
+        android:icon="@drawable/ic_view"
+
+        />
+    <item android:id="@+id/recipes_categories"
+        android:title="@string/Recipes_Categories"
+        android:icon="@drawable/ic_recipes_categories"
+
+        />
+    <item android:id="@+id/about"
+        android:title="@string/About_Us"
+        android:icon="@drawable/ic_aboutus"
+        />
+    <item android:id="@+id/logout"
+        android:title="@string/Logout"
+        android:icon="@drawable/ic_logo_out"
+        />
+
+</menu>

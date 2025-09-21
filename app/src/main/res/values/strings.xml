@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Recipes Diary</string>
+    <string name="open">Open</string>
+    <string name="close">Close</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+    <string name="name_err">Enter the name</string>
+    <string name="email_err">Enter the email</string>
+    <string name="password_err">Enter password </string>
+    <string name="phone_err">Enter correct</string>
+    <string name="gender_err">Enter gender</string>
+    <string name="city_err">Enter the city</string>
+    <string name="check_remember">Remember me</string>
+
+    <string name="search">Search Recipes</string>
+
+    <string name="msg_loading">Loading...</string>
+    <string name="toast_message">Playback completed.</string>
+    <string name="Create_Profile">Create Profile</string>
+    <string name="Booked_Marked_Recipes">Booked Marked Recipes</string>
+    <string name="Share_Recipes">Share Recipes</string>
+    <string name="Language">Language</string>
+    <string name="View_Categories">View Categories</string>
+    <string name="Recipes_Categories">Recipes Categories</string>
+    <string name="About_Us">About Us</string>
+    <string name="Logout">Logout</string>
+
+
+    <string name="Home">Home</string>
+    <string name="Profile">Profile</string>
+    <string name="Notification">Notification</string>
+
+
+    <string name="Chef_Name">Chef Name</string>
+    <string name="Password">Password</string>
+    <string name="Forgot_Password">Forgot Password?</string>
+    <string name="LOGIN">LOGIN</string>
+    <string name="REGISTER">REGISTER</string>
+
+    <string name="About">About</string>
+    <string name="Recipes">Recipes</string>
+    <string name="Videos">Videos</string>
+
+
+    <string name="User_Sign">User Sign</string>
+    <string name="User_Registration">User Registration</string>
+    <string name="Chef_Sign">Chef Sign</string>
+    <string name="Chef_Registration">Chef Registration</string>
+
+    <string name="Single_Recipes">Single Recipes</string>
+    <string name="Multi_Recipes">Multi Recipes</string>
+
+    <string name="User_Name">User Name</string>
+    <string name="User_Email">User Email</string>
+    <string name="Phone_Number">Phone Number</string>
+    <string name="Gander">Gander</string>
+    <string name="City">City</string>
+
+
+    <string name="Username">Username</string>
+    <string name="UserDate_of_Birth">User Date of Birth</string>
+    <string name="Habits">Habits</string>
+
+    <string name="Recipes_Name_Video">Recipes Name Video</string>
+    <string name="Recipes_Video_YouTube_URL">Recipes Video YouTube URL</string>
+    <string name="Upload_Video">Upload Video</string>
+
+
+    <string name="Preparation_Time">Preparation Time</string>
+    <string name="Cooking_Hours">Cooking Hours</string>
+    <string name="Serves">Serves</string>
+    <string name="Ingredients_Required">Ingredients Required</string>
+    <string name="Method">Method</string>
+
+
+    <string name="Pakistani_Recipes">Pakistani Recipes</string>
+    <string name="Chinese_Recipes">Chinese Recipes</string>
+    <string name="Germani_Recipes">Germani Recipes</string>
+    <string name="FastFood_Recipes">FastFood Recipes</string>
+
+    <string name="Recipe_Photo">Recipe Photo</string>
+    <string name="Recipe_Name">Recipe Name</string>
+    <string name="Save">Save</string>
+
+    <string name="Chef_Email">Chef Email</string>
+    <string name="Chef_Date_of_Birth">Chef Date of Birth</string>
+    <string name="Skill">Skill</string>
+    <string name="Experience">Experience</string>
+    <string name="Eduction">Education</string>
+
+    <string name="My_Profile">My Profile</string>
+    <string name="Upload_Recipes">Upload Recipes</string>
+    <string name="Recipes_Video">Recipes Video</string>
+    <string name="My_Favorite">My Favorite</string>
+    <string name="Setting">Setting</string>
+
+    <string name="Following">Following</string>
+
+
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Chef_Account_Setting"
+    android:background="@color/colorPrimary"
+    >
+    <Button
+        android:id="@+id/languge_setting"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="50dp"
+        android:background="@color/colorPrimaryDark"
+        android:text="@string/Language"
+        android:textSize="25dp"
+        android:textColor="@color/colorWhites">
+
+    </Button>
+    <Button
+        android:id="@+id/about_us"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="150dp"
+        android:background="@color/colorPrimaryDark"
+        android:text="@string/About_Us"
+        android:textSize="25dp"
+        android:textColor="@color/colorWhites">
+
+    </Button>
+
+</RelativeLayout>

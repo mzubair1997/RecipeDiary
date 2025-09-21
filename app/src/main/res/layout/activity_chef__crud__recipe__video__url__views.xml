@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Chef_CRUD_Recipe_Video_URL_Views"
+    android:background="@color/colorPrimary"
+    >
+    <EditText
+
+        android:id="@+id/video_recipe_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        />
+   <LinearLayout
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:layout_marginLeft="50dp"
+       android:layout_marginTop="50dp"
+       >
+      <RelativeLayout
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content">
+          <TextView
+              android:id="@+id/curd_recipe_video_textview"
+              android:layout_width="250dp"
+              android:layout_height="40dp"
+              android:layout_marginLeft="30dp"
+              android:background="@color/colorPrimaryDark"
+              android:textColor="@color/colorWhites"
+              android:text="@string/Recipes_Name_Video"
+              android:textSize="22dp"
+              android:textStyle="bold"
+              android:textAlignment="center"
+
+              />
+
+          <EditText
+              android:id="@+id/curd_recipe_video_name"
+              android:layout_width="300dp"
+              android:layout_height="60dp"
+              android:layout_marginTop="50dp"
+              android:background="@color/colorPrimaryDark"
+              android:textColor="@color/colorWhites"
+              android:text="@string/Recipe_Name"
+              android:textAlignment="center"
+              android:textSize="22dp"
+              android:textStyle="bold"
+              />
+      </RelativeLayout>
+
+
+
+   </LinearLayout>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="200dp"
+        >
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/curd_recipe_video_url_textview"
+                android:layout_width="250dp"
+                android:layout_height="55dp"
+                android:layout_marginLeft="30dp"
+                android:background="@color/colorPrimaryDark"
+                android:textColor="@color/colorWhites"
+                android:text="@string/Recipes_Video_YouTube_URL"
+                android:textSize="22dp"
+                android:textStyle="bold"
+                android:textAlignment="center"
+
+                />
+
+            <EditText
+                android:id="@+id/curd_recipe_video_url"
+                android:layout_width="300dp"
+                android:layout_height="60dp"
+                android:layout_marginTop="60dp"
+                android:background="@color/colorPrimaryDark"
+                android:textColor="@color/colorWhites"
+                android:text="@string/Recipes_Video_YouTube_URL"
+                android:textAlignment="center"
+                android:textSize="22dp"
+                android:textStyle="bold"
+                />
+        </RelativeLayout>
+
+
+
+    </LinearLayout>
+
+</RelativeLayout>
